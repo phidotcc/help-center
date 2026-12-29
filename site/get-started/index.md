@@ -17,10 +17,10 @@ Go to the [Phi download page](https://phibrowser.com/download/), download the `.
 If you use [Homebrew](https://brew.sh/), install Phi with:
 
 ```sh
-brew install --cask phibrowser/tap/phi
+brew install --cask phidotcc/tap/phi
 ```
 
-This automatically taps `phibrowser/tap` and installs the Phi cask. Updates are handled by Phi itself, so you do not need to upgrade through Homebrew.
+This automatically taps `phidotcc/tap` and installs the Phi cask. Updates are handled by Phi itself, so you do not need to upgrade through Homebrew.
 
 ## First run
 
