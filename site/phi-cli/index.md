@@ -20,7 +20,7 @@ Unlike automation tools that launch a blank, throwaway browser, the CLI drives *
 
 ```bash
 npm install -g @phibrowser/cli          # npm
-brew install phibrowser/tap/phi-cli     # Homebrew
+brew install phidotcc/tap/phi-cli       # Homebrew
 ```
 
 Both install the `phi` command, plus `phibrowser` as an alias for it. It needs macOS, Node 22 or newer, and Phi Browser 2.4.0 or newer, because the CLI is a client, not a browser. If Phi Browser is missing or too old, the CLI offers to install or update it for you, from the same signed release feed the app updates itself from; `phi install browser` does the same without a prompt.

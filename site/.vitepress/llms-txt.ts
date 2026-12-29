@@ -30,7 +30,7 @@ const SUMMARY =
   "Guides and FAQ for Phi Browser, a web browser for Macs with a built-in AI assistant, made by Phinomenon Inc.";
 const MAIN_SITE_LLMS_URL = "https://phibrowser.com/llms.txt";
 const LICENSE_NOTE =
-  "Content © Phinomenon Inc., licensed under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Source: https://github.com/phibrowser/help-center";
+  "Content © Phinomenon Inc., licensed under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Source: https://github.com/phidotcc/help-center";
 const FAQ_ROUTE = "/faq/";
 const UNGROUPED_HEADING = "More";
 const CALLOUT_LABELS: Record<string, string> = {

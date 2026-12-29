@@ -379,7 +379,7 @@ export default defineConfig({
       },
     },
     socialLinks: [
-      { icon: "github", link: "https://github.com/phibrowser/help-center" },
+      { icon: "github", link: "https://github.com/phidotcc/help-center" },
     ],
   },
 });
