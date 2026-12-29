@@ -20,7 +20,7 @@ A diferencia de las herramientas de automatización que lanzan un navegador vac�
 
 ```bash
 npm install -g @phibrowser/cli          # npm
-brew install phibrowser/tap/phi-cli     # Homebrew
+brew install phidotcc/tap/phi-cli       # Homebrew
 ```
 
 Ambos instalan el comando `phi`, más `phibrowser` como alias. Necesita macOS, Node 22 o más reciente y Phi Browser 2.4.0 o más reciente, porque la CLI es un cliente, no un navegador. Si Phi Browser falta o es demasiado antiguo, la CLI se ofrece a instalarlo o actualizarlo por ti, desde el mismo canal de versiones firmado con el que la app se actualiza a sí misma; `phi install browser` hace lo mismo sin preguntar.

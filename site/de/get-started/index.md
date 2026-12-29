@@ -17,10 +17,10 @@ Phi Browser läuft auf macOS (Apple Silicon, macOS 14 oder neuer). Installiere i
 Wenn du [Homebrew](https://brew.sh/) verwendest, installiere Phi mit:
 
 ```sh
-brew install --cask phibrowser/tap/phi
+brew install --cask phidotcc/tap/phi
 ```
 
-Das fügt automatisch den Tap `phibrowser/tap` hinzu und installiert das Phi-Cask. Updates übernimmt Phi selbst, du musst also nicht über Homebrew aktualisieren.
+Das fügt automatisch den Tap `phidotcc/tap` hinzu und installiert das Phi-Cask. Updates übernimmt Phi selbst, du musst also nicht über Homebrew aktualisieren.
 
 ## Erster Start
 

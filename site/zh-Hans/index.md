@@ -20,7 +20,7 @@ hero:
       link: /zh-Hans/get-started/
     - theme: alt
       text: GitHub
-      link: https://github.com/phibrowser/help-center
+      link: https://github.com/phidotcc/help-center
 
 features:
   - icon: 🧭

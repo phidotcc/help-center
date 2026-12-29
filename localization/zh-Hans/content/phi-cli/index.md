@@ -20,7 +20,7 @@ phi close
 
 ```bash
 npm install -g @phibrowser/cli          # npm
-brew install phibrowser/tap/phi-cli     # Homebrew
+brew install phidotcc/tap/phi-cli       # Homebrew
 ```
 
 两种方式都会安装 `phi` 命令，外加一个别名 `phibrowser`。它需要 macOS、Node 22 或更新版本，以及 Phi Browser 2.4.0 或更新版本，因为 CLI 只是客户端，不是浏览器。如果没装 Phi Browser 或版本太旧，CLI 会提议替你安装或更新，来源与应用自我更新所用的签名发布源相同；`phi install browser` 做的是同一件事，只是不再询问。

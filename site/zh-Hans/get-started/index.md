@@ -17,10 +17,10 @@ Phi Browser 运行在 macOS 上（Apple 芯片，macOS 14 或更高版本）。�
 如果你使用 [Homebrew](https://brew.sh/)，用这条命令安装 Phi：
 
 ```sh
-brew install --cask phibrowser/tap/phi
+brew install --cask phidotcc/tap/phi
 ```
 
-这条命令会自动添加 `phibrowser/tap` 这个 tap，并安装 Phi 的 cask。更新由 Phi 自己处理，你不需要通过 Homebrew 升级。
+这条命令会自动添加 `phidotcc/tap` 这个 tap，并安装 Phi 的 cask。更新由 Phi 自己处理，你不需要通过 Homebrew 升级。
 
 ## 首次运行
 
